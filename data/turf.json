@@ -1,0 +1,26 @@
+{
+  "id": "turf-001",
+  "name": "Xciteplay Club",
+  "rating": 4.5,
+  "address": "123 Park Lane, Bengaluru",
+  "phone": "+91 98765 43210",
+  "about": "Premium 5-a-side football turf with night lighting, shower rooms, and café.",
+  "timings": {
+    "open": "06:00 AM",
+    "close": "11:00 PM",
+    "note": "Peak pricing applies after 6 PM"
+  },
+  "amenities": ["Parking", "Showers", "Café", "Drinking Water", "Lights"],
+  "sportsAvailable": ["Football", "Cricket", "Box Cricket"],
+  "offers": [
+    { "title": "Morning Saver", "detail": "10% off 6–9 AM" },
+    { "title": "Weekday Deal", "detail": "₹100 off Mon–Thu" }
+  ],
+  "reviews": [
+    { "user": "Aarav", "rating": 5, "comment": "Great turf quality and friendly staff." },
+    { "user": "Diya", "rating": 4, "comment": "Evening slots are busy, book in advance!" }
+  ],
+  "pricePerHour": 1200,
+  "bannerImage": "assets/splash-icon.png",
+  "mapPreview": "assets/icon.png"
+}
